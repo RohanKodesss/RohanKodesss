@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=170&section=header&text=Rohan%20Kumar&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%C2%B7%20Freelancer%20in%20Training&descAlignY=60&descSize=16" alt="Rohan Kumar" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=170&section=header&text=Rohan%20Kumar&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Aspiring%20Software%20Engineer%20%C2%B7%20Freelancer%20in%20Training&descAlignY=60&descSize=16&animation=fadeIn" alt="Rohan Kumar" />
 
-I build useful software and learn by turning ideas into projects.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&height=45&lines=I+build+useful+software;I+learn+by+shipping+projects;Python+%C2%B7+Java+%C2%B7+JavaScript+%C2%B7+C%2B%2B;Open+to+collaborate+and+freelance" alt="Typing animation" />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=vercel&logoColor=white)](https://rohan-zes.runs-on.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohan-kodess/)
@@ -56,4 +56,4 @@ I build useful software and learn by turning ideas into projects.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=90&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=90&section=footer&animation=twinkling" width="100%" alt="" />
